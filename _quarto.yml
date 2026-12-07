@@ -5,20 +5,16 @@ project:
 website:
   title: "Maeve Berner's Data Science Website"
   search: false
-  open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
-  page-footer: "Made with Quarto and Elbow Grease <3"
+  open-graph: true
+  page-footer: "Made with Quarto and Elbow Grease"
   navbar:
     right:
       - text: Home
         href: index.qmd
       - text: Test
-<<<<<<< HEAD
         href: Untitled.qmd
       - text: Blog
         href: Blog.qmd
-=======
-        href: Untitledd.qmd
->>>>>>> f84c110217f6692a90d81e7fc59859d064835d24
     tools: 
       - icon: github
         text: Github
