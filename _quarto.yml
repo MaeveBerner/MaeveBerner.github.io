@@ -12,9 +12,13 @@ website:
       - text: Home
         href: index.qmd
       - text: Test
+<<<<<<< HEAD
         href: Untitled.qmd
       - text: Blog
         href: Blog.qmd
+=======
+        href: Untitledd.qmd
+>>>>>>> f84c110217f6692a90d81e7fc59859d064835d24
     tools: 
       - icon: github
         text: Github
