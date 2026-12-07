@@ -1,25 +1,25 @@
 ---
 title: "Maeve Berner"
-subtitle: "Data Scientist"
+subtitle: "Data Scientist and College Student"
 # `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
 image: profile.jpg
-image-alt: "Photo of a door partially open revealing a green landscape"
+image-alt: "Photo of me in my apartment"
 about: # https://quarto.org/docs/websites/website-about.html
   template: broadside
   links:
     - icon: github
       text: Github
-      href: https://github.com
+      href: https://github.com/MaeveBerner
     - icon: linkedin
       text: LinkedIn
       href: https://linkedin.com
 ---
 
-A little bit about me and my life. 
+I really like my cats and sweet tea.
 
 ## Education
 
-University of XYZ, City \| Location \| Sept 20XX - June 20XX
+Reed College, Portland \| Oregon \| Aug 2024 - May 2028
 
 ## Experience
 

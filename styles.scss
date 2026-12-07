@@ -3,12 +3,12 @@
 /* Quarto and Bootstrap Variables */
 // https://quarto.org/docs/output-formats/html-themes.html#sass-variables
 
-$body-bg: white; 
-$body-color: #333333;
-$primary: #333333;
+$body-bg: rgb(48, 40, 40); 
+$body-color: #f9f1f1;
+$primary: #f9f1f1;
 
 // Common variables to add a bit more color: $link-color, $headings-color, $navbar-bg
-$navbar-bg: #eeeeee;
+$navbar-bg: #6e6d6d;
 
 // Code background a bit closer to text color
 $code-color: $body-color;

@@ -3,14 +3,16 @@ project:
   output-dir: docs
 
 website:
-  title: "My Website"
+  title: "Maeve Berner's Data Science Website"
   search: false
   open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
-  page-footer: "Made with ❤️ and Quarto"
+  page-footer: "Made with Quarto and Elbow Grease <3"
   navbar:
     right:
       - text: Home
         href: index.qmd
+      - text: Test
+        href: Untitledd.qmd
     tools: 
       - icon: github
         text: Github
